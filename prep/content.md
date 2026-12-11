@@ -69,7 +69,7 @@ Countdown Clocks are crucial hardware infrastructure within the New York City Su
 By reinforcing the countdown clock system, the New York City Subway made quick arrivals more accessible to all.
 
 ## Part B: possible future technology
-* Advanced Communications-Based Train Control (ACBTC)
+* Advanced Communications-Based Train Control (ACBTC) for Rail
   * While current CBTC is widely effective for maintaining efficient, reliable service, it can accommodate a service reduction, but cannot work around one. Once an incident as simple as track litter occurs, the entire CBTC system becomes practically useless, as it cannot operate trains that cannot move. As such, disruptions like these often lead to partial suspensions, creating a massive, daily logistical headache for commuters who simply want to get to their destination on time. As such, I promise a newer, state-of-the-art Advanced Communications-Based Train Control system. This new ACBTC system would be much more intelligent and route around service disruptions to prevent complete loss of service.
 As we know, during partial suspensions, an entire portion of a branch gets hit with an outage / loss of service. During sudden disruptions like these, there is little to no way to work around such a disruption without running late immediately or being crammed into a crowded alternative alongside hundreds other commuters thinking the same as you. However, ACBTC would bypass service loss entirely.
 * ACBTC would utilize the New York City Subway's complex network of track switches to immediately route around a service disruption.
@@ -87,3 +87,16 @@ Another primary issue is navigational signage. Because most rolling stock databa
       * The goal of this new software addition would be to notify passengers visually of a change in route, especially as the sound via the passenger announcement system can often be drained out by degraded speakers or noisy background.
    
 ACBTC would be an extremely efficient, streamlined automated system designed to keep the system moving, even in situations where disruptions happen. I have further plans for expansion of capabilities of this technology, though this functionality is the primary purpose.
+
+Now, what about buses?
+* Automatic Collision Avoidance & Traffic Clearance System [ACATCS] / Automatic Operation Management [AOM] for Buses
+ * Buses today get into various dilemmas that stop them from moving. Buses arguably face the most delays and cancellations, whether from equipment failure, lack of equipment or operator availability, battling traffic, or collisions. This is why I am now proposing a brand new system, named ACATCS and AOM.
+  * ACATCS would be retrofitted into the driver dashboard. Using the existing Automatic Bus Lane Enforcement [ABLE] camera systems, the bus would constantly scan for erratic driving ahead, as well as for sudden obstructions. If an obstruction were to suddenly appear last second, the bus would immediately set off a hard brake system that brings the bus to a stop immediately, if going at high speeds. This would likely damage the brakes, but would save the lives of everyone on board. The same would apply, but with lighter stopping force, in the event of an obstruction at slow speeds.
+   * To prevent passenger injury from the sudden stopping force, safety nets would deploy from between the poles and in front of the operator to cushion an impact.
+   * ACATCS would also constantly scan for any person breaking traffic laws, such as cutting up, and then direct the bus around quickly to reduce delay while getting away from potentially problematic drivers.
+  * AOM would be an operational manager for the bus. This system would be retrofitted into the cab, and control operator safety during operation.
+   * During operation, if the operator were to get into an accident, AOM would automatically communicate to the next bus to pick up passengers stranded from a forced OOS [Out of Service].
+   * During operation, if the operator were to get into an altercation, AOM would deploy a sheet of bulletproof glass through the driver's compartment door to stop the assailant. The ramp would deploy into the closed front door to trap them until law enforcement arrives.
+   * AOM would also assist in rerouted operation; the system would calculate the most efficient route (or give instructions from dispatch) during a reroute, changing destination signs and interior overhead screens respectively to match (existing screens and displays do not reflect sudden routing changes).
+
+I plan to do much more with these concepts, especially ACATCS and AOM, as I see quite some potential in them!
